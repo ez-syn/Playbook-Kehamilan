@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import { BabyFaceIcon } from './BabyIllustrations';
 import { ChatIdeasView } from './ChatIdeasView';
+import { HeartfeltPrayersSection } from './HeartfeltPrayersSection';
 
 interface AffirmationViewProps {
   onNavigate: (page: PageView) => void;
@@ -270,6 +271,7 @@ export const AffirmationView: React.FC<AffirmationViewProps> = ({ onNavigate }) 
   const [isBreathing, setIsBreathing] = useState<boolean>(false);
   const [breathPhase, setBreathPhase] = useState<'tarik' | 'tahan' | 'embus'>('tarik');
   const [breathTimer, setBreathTimer] = useState<number>(4);
+  const [justFinishedBreathing, setJustFinishedBreathing] = useState<boolean>(false);
 
   useEffect(() => {
     try {
@@ -543,7 +545,14 @@ export const AffirmationView: React.FC<AffirmationViewProps> = ({ onNavigate }) 
                     </div>
 
                     <button
-                      onClick={() => setIsBreathing(false)}
+                      onClick={() => {
+                        setIsBreathing(false);
+                        setJustFinishedBreathing(true);
+                        setTimeout(() => {
+                          const el = document.getElementById('doa-menyentuh-hati');
+                          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        }, 150);
+                      }}
                       className="px-4 py-1.5 rounded-full bg-[#3D5C37] text-white text-xs font-bold hover:bg-[#2e472a] transition-colors cursor-pointer"
                     >
                       Selesai Sesi
@@ -555,7 +564,10 @@ export const AffirmationView: React.FC<AffirmationViewProps> = ({ onNavigate }) 
                       Tekan tombol di bawah untuk memulai siklus pernapasan terpandu.
                     </p>
                     <button
-                      onClick={() => setIsBreathing(true)}
+                      onClick={() => {
+                        setIsBreathing(true);
+                        setJustFinishedBreathing(false);
+                      }}
                       className="w-full py-2.5 rounded-full bg-[#3D5C37] text-white text-xs font-bold hover:bg-[#2e472a] transition-colors shadow-2xs flex items-center justify-center gap-2 cursor-pointer"
                     >
                       <Wind className="w-4 h-4" />
@@ -565,6 +577,9 @@ export const AffirmationView: React.FC<AffirmationViewProps> = ({ onNavigate }) 
                 )}
               </div>
             </div>
+
+            {/* Pesan Doa Menyentuh Hati Khusus Promil & Mengandung */}
+            <HeartfeltPrayersSection justFinishedBreathing={justFinishedBreathing} />
 
             {/* Category Navigation Tabs */}
             <div className="space-y-4">
