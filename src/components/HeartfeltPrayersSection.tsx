@@ -193,7 +193,7 @@ export const HeartfeltPrayersSection: React.FC<HeartfeltPrayersSectionProps> = (
                 Pilihan Untaian Doa ({currentCategoryPrayers.length})
               </span>
               <span className="text-[11px] text-[#9B414C] font-bold">
-                {selectedCategory === 'promil' ? 'Fase Menanti' : 'Fase Hamil & Lahir'}
+                {selectedCategory === 'promil' ? 'Fase Promil Bahagia' : 'Fase Hamil & Lahir'}
               </span>
             </div>
 
@@ -249,7 +249,7 @@ export const HeartfeltPrayersSection: React.FC<HeartfeltPrayersSectionProps> = (
               </div>
               <p className="font-medium leading-relaxed italic">
                 {selectedCategory === 'promil' 
-                  ? '“Bukan kamu yang terlambat, tapi Tuhan sedang menyempurnakan cerita terindah untuk kalian berdua.”'
+                  ? '“Nikmati setiap tawa dan momen berdua hari ini—hati yang tenang dan bahagia adalah tempat ternyaman untuk menyambut hadiah terindah.”'
                   : '“Setiap rasa mual dan pegal yang kamu rasakan adalah bukti cinta yang sedang bekerja membangun kehidupan.”'}
               </p>
             </div>

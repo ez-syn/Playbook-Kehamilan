@@ -18,18 +18,18 @@ export interface HeartfeltPrayer {
 
 export const HEARTFELT_PRAYERS: HeartfeltPrayer[] = [
   // ============================================
-  // KATEGORI 1: UNTUK YANG SEDANG PROMIL (MENANTI)
+  // KATEGORI 1: UNTUK YANG SEDANG PROMIL (POSITIVE VIBES)
   // ============================================
   {
     id: 'doa-promil-1',
     category: 'promil',
     categoryLabel: 'Sedang Promil',
-    audienceLabel: 'Untuk Hati yang Menanti Garis Dua',
-    title: 'Untuk Air Mata yang Sering Disembunyikan',
-    subtitle: 'Bila ada hari-hari di mana lelah menepis tanya orang dan menata harap dari nol.',
+    audienceLabel: 'Doa Hati Gembira Menyambut Buah Hati',
+    title: 'Menyambut Keajaiban Kecil dengan Hati yang Ringan & Penuh Syukur',
+    subtitle: 'Menikmati perjalanan ikhtiar dengan rasa optimis, tenang, dan penuh suka cita.',
     prayerText: 
-      '“Tuhan Yang Maha Pengasih, Engkau tahu betul betapa dalamnya rindu kami pada hadirnya malaikat kecil di rumah ini. Engkau tahu lelahnya menepis pertanyaan kerabat, lelahnya melihat tespek yang belum bergaris dua, dan sepinya malam saat kami saling pandang berusaha menguatkan satu sama lain.\n\nHari ini, kami tarik napas dalam-dalam dan memohon: lapangkanlah rahim dan batin kami. Basuh setiap rasa kecewa dengan keyakinan bahwa Engkau tidak pernah terlambat, Engkau sedang merajut waktu terbaik.\n\nJangan biarkan ikhtiar ini mengikis kemesraan kami berdua, tapi jadikanlah ia perekat yang makin kokoh. Dan saat harinya tiba nanti, titipkanlah anak yang sehat, sempurna, dan membawa sejuk bagi kehidupan kami. Aamiin.”',
-    whisperTip: 'Tarik napas perlahan... Letakkan tangan kanan di dada dan tangan kiri di perut bawah. Lepaskan segala beban yang tertahan.',
+      '“Tuhan Yang Maha Baik, terima kasih atas semua kebahagiaan dan rezeki hangat yang sudah Engkau titipkan di rumah kami sampai hari ini.\n\nDengan hati yang tenang dan penuh suka cita, kami menitipkan doa terbaik untuk hadirnya buah hati di waktu yang paling indah menurut-Mu. Lapangkanlah hati kami agar selalu dipenuhi rasa syukur, pikiran yang cerah, dan semangat yang positif setiap hari.\n\nLancarkanlah setiap ikhtiar baik yang kami jalani berdua. Hadirkanlah malaikat kecil kami di saat kami berdua paling siap, paling bahagia, dan paling hangat untuk menyambutnya. Aamiin.”',
+    whisperTip: 'Tarik napas pelan sambil tersenyum hangat... Letakkan tangan di dada, rasakan rasa syukur dan tenang yang mengalir di seluruh tubuhmu.',
     themeColor: {
       bg: '#FFF5F6',
       border: '#F8D2D6',
@@ -42,12 +42,12 @@ export const HEARTFELT_PRAYERS: HeartfeltPrayer[] = [
     id: 'doa-promil-2',
     category: 'promil',
     categoryLabel: 'Sedang Promil',
-    audienceLabel: 'Doa Kesiapan Rahim & Ketenangan Jiwa',
-    title: 'Tubuhku Tidak Gagal, Rahimku Sedang Dipersiapkan',
-    subtitle: 'Menyembuhkan rasa bersalah pada tubuh sendiri dan menyerahkan hasil dengan damai.',
+    audienceLabel: 'Doa Kesehatan, Kesuburan & Energi Positif',
+    title: 'Tubuh yang Sehat, Segar, dan Siap Menjadi Rumah Ternyaman',
+    subtitle: 'Mengirimkan rasa sayang dan energi baik untuk diri sendiri setiap hari.',
     prayerText: 
-      '“Tuhan Yang Maha Lembut, peluklah tubuh dan pikiranku hari ini. Hilangkan rasa bersalah yang sering berbisik bahwa tubuh ini kurang atau tidak cukup. Aku berterima kasih pada tubuhku yang terus bertahan dan berikhtiar setiap hari.\n\nBerkahilah setiap butir vitamin yang kuminum, setiap makanan bernutrisi yang kami santap, dan setiap langkah konsultasi medis yang kami tempuh. Jadikanlah rahim ini taman yang subur, hangat, dan ramah untuk bertumbuhnya benih kehidupan.\n\nBeri kami kedamaian hati agar tidak terburu-buru oleh waktu orang lain. Kami percaya, benih cinta kami akan bersemi di musim yang paling indah menurut rencana-Mu.”',
-    whisperTip: 'Ucapkan rasa terima kasih ke tubuhmu sendiri. Tubuhmu sedang bekerja sangat keras untuk mempersiapkan segalanya.',
+      '“Tuhan Yang Maha Pengasih, terima kasih untuk tubuh yang sehat, kuat, dan terus bekerja dengan luar biasa setiap hari. Aku mencintai dan merawat tubuh ini dengan penuh rasa syukur.\n\nBerkahilah setiap makanan bergizi yang kami nikmati, vitamin yang kami konsumsi, istirahat yang cukup, dan langkah-langkah sehat yang kami biasakan. Jadikanlah rahim ini tempat yang hangat, subur, nyaman, dan penuh cinta untuk bertumbuhnya kehidupan baru.\n\nAlirkan ketenangan di setiap sel tubuh kami, jauhkan pikiran dari rasa terburu-buru, dan biarkan semuanya tumbuh sealami dan seindah rencana-Mu.”',
+    whisperTip: 'Ucapkan terima kasih pada dirimu sendiri hari ini. Kamu hebat sudah merawat tubuh dan pikiranmu dengan penuh cinta.',
     themeColor: {
       bg: '#FAF2F9',
       border: '#ECCFE6',
@@ -60,12 +60,12 @@ export const HEARTFELT_PRAYERS: HeartfeltPrayer[] = [
     id: 'doa-promil-3',
     category: 'promil',
     categoryLabel: 'Sedang Promil',
-    audienceLabel: 'Doa Suami-Istri yang Kompak',
-    title: 'Kuatkan Kami Berdua, Jangan Biarkan Cinta Ini Goyah',
-    subtitle: 'Agar perjalanan promil menjadi petualangan cinta, bukan beban yang memicu pertengkaran.',
+    audienceLabel: 'Doa Suami-Istri Penuh Cinta & Tawa',
+    title: 'Menikmati Momen Berdua dengan Penuh Mesra dan Bahagia',
+    subtitle: 'Menjadikan masa persiapan ini sebagai momen manis untuk makin jatuh cinta lagi.',
     prayerText: 
-      '“Tuhan, kami berdua menikah karena cinta. Maka saat ujian penantian ini terasa panjang, jangan izinkan ego atau rasa lelah membuat kami saling menyalahkan.\n\nLembutkan tutur kata kami saat kami sama-sama penat. Ingatkan kami bahwa pasangan hidup adalah rezeki yang sudah nyata kami miliki hari ini. Jadikan pelukan kami tempat paling aman untuk pulang dan menangis tanpa dihakimi.\n\nBimbing kami agar tetap saling menggenggam erat, menikmati tawa bersama, dan terus saling mencintai apa pun yang terjadi.”',
-    whisperTip: 'Bacalah doa ini bersama pasangan sambil saling menggenggam tangan dengan hangat.',
+      '“Tuhan, terima kasih telah mempertemukan kami berdua sebagai pasangan yang saling melengkapi. Di masa persiapan ini, berkahilah hari-hari kami dengan banyak tawa, obrolan hangat, dan kencan-kencan kecil yang menyenangkan.\n\nJadikanlah rumah kami selalu penuh energi positif dan rasa aman. Biarkan setiap pelukan dan genggaman tangan kami makin menguatkan cinta yang sudah Engkau tumbuhkan, sambil hati kami bersiap menyambut anggota keluarga baru dengan senyuman terbaik.\n\nSemoga kebahagiaan kami berdua menjadi jalan datangnya rezeki anak yang sehat, ceria, dan membawa berkah bagi keluarga kecil kami. Aamiin.”',
+    whisperTip: 'Bacalah doa ini berdua sambil berpelukan atau menggenggam tangan pasangan dengan senyum manis.',
     themeColor: {
       bg: '#FFF9F0',
       border: '#F5E3CE',
